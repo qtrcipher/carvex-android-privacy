@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Carvex Privacy Policy (Android)</title>
+  <title>Carvex Privacy Policy · سياسة خصوصية كارفكس</title>
   <style>
     :root { color-scheme: light dark; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.6;
+      line-height: 1.7;
       max-width: 760px;
       margin: 0 auto;
-      padding: 2rem 1.25rem 4rem;
+      padding: 1.5rem 1.25rem 4rem;
       color: #1a1a1a;
       background: #ffffff;
     }
@@ -19,99 +19,212 @@
       body { color: #e6e6e6; background: #0f0f12; }
       a { color: #4fd1c5; }
       code { background: #1c1c22; }
+      .lang-btn { border-color: #3a3a42; color: #e6e6e6; }
+      .lang-btn.active { background: #00897b; border-color: #00897b; color: #fff; }
     }
     h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
     h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid rgba(128,128,128,.25); padding-bottom: .3rem; }
     .effective { color: #888; font-size: .95rem; margin-top: 0; }
-    ul { padding-left: 1.25rem; }
+    ul { padding-inline-start: 1.25rem; }
     code { background: #f0f0f2; padding: .1rem .35rem; border-radius: 4px; font-size: .9em; }
     a { color: #00897b; }
+    .lang-switch { display: flex; gap: .5rem; justify-content: flex-end; margin-bottom: 1rem; }
+    .lang-btn {
+      font: inherit; cursor: pointer; padding: .35rem .9rem; border-radius: 999px;
+      border: 1px solid #d8d8dc; background: transparent; color: #1a1a1a;
+    }
+    .lang-btn.active { background: #00897b; border-color: #00897b; color: #fff; }
+    [dir="rtl"] { text-align: right; }
+    [hidden] { display: none; }
   </style>
 </head>
 <body>
-  <h1>Carvex — Privacy Policy</h1>
-  <p class="effective">Android (Huawei AppGallery) · Effective date: June 15, 2026</p>
+  <div class="lang-switch">
+    <button class="lang-btn active" id="btn-en" onclick="setLang('en')">English</button>
+    <button class="lang-btn" id="btn-ar" onclick="setLang('ar')">العربية</button>
+  </div>
 
-  <p>
-    Carvex is an Android app, distributed via Huawei AppGallery, that aggregates
-    used-car listings from public marketplaces across the GCC region (Qatar, UAE,
-    Saudi Arabia, Kuwait, Bahrain, and Oman). This policy explains what data the
-    app does and does not collect.
-  </p>
+  <!-- ============ ENGLISH ============ -->
+  <main id="en" dir="ltr" lang="en">
+    <h1>Carvex — Privacy Policy</h1>
+    <p class="effective">Android (Huawei AppGallery) · Effective date: June 15, 2026</p>
 
-  <h2>Overview</h2>
-  <p>
-    Carvex is built to be privacy-respecting. It does not require you to create an
-    account, does not ask for your name, email, or phone number, and does not track
-    your location.
-  </p>
+    <p>
+      Carvex is an Android app, distributed via Huawei AppGallery, that aggregates
+      used-car listings from public marketplaces across the GCC region (Qatar, UAE,
+      Saudi Arabia, Kuwait, Bahrain, and Oman). This policy explains what data the
+      app does and does not collect.
+    </p>
 
-  <h2>Data stored on your device</h2>
-  <p>
-    Your favorites, saved searches, notes, and recently-viewed history are stored
-    <strong>only on your device</strong>. This data is never uploaded to us or
-    shared with anyone. Uninstalling the app deletes it.
-  </p>
+    <h2>Overview</h2>
+    <p>
+      Carvex is built to be privacy-respecting. It does not require you to create an
+      account, does not ask for your name, email, or phone number, and does not track
+      your location.
+    </p>
 
-  <h2>Car listing data</h2>
-  <p>
-    Most listings are fetched directly from public classifieds. Premium listings are
-    fetched from a server we operate (hosted on Google Firebase Storage). Like any
-    web server, that server records standard request logs — your IP address and the
-    time of the request — used only to operate and secure the service.
-  </p>
+    <h2>Data stored on your device</h2>
+    <p>
+      Your favorites, saved searches, notes, and recently-viewed history are stored
+      <strong>only on your device</strong>. This data is never uploaded to us or
+      shared with anyone. Uninstalling the app deletes it.
+    </p>
 
-  <h2>Advertising</h2>
-  <p>Carvex displays ads through <strong>Huawei Ads (Petal Ads)</strong>. To serve ads, Huawei Ads may collect and process:</p>
-  <ul>
-    <li>Huawei OAID (Open Advertising ID) — a resettable advertising identifier</li>
-    <li>IP address</li>
-    <li>Approximate (country/region-level) location</li>
-    <li>Ad interaction data (e.g., which ads you view or tap)</li>
-  </ul>
-  <p>
-    This data is used to serve and measure ads. You can reset or limit your
-    advertising identifier at any time in your device settings
-    (Settings → Privacy → Ads / OAID). <strong>Premium subscribers do not see ads.</strong>
-    Huawei Ads is governed by Huawei's own privacy policy.
-  </p>
+    <h2>Car listing data</h2>
+    <p>
+      Most listings are fetched directly from public classifieds. Premium listings are
+      fetched from a server we operate (hosted on Google Firebase Storage). Like any
+      web server, that server records standard request logs — your IP address and the
+      time of the request — used only to operate and secure the service.
+    </p>
 
-  <h2>Subscriptions (in-app purchases)</h2>
-  <p>Carvex offers an optional premium subscription:</p>
-  <ul>
-    <li>Carvex Premium Monthly — USD 1.99 / month</li>
-    <li>Carvex Premium Yearly — USD 9.99 / year</li>
-  </ul>
-  <p>
-    Payments are processed by <strong>Huawei In-App Purchases (HMS IAP)</strong>.
-    Carvex does not receive or store your payment-card details. Subscriptions can be
-    managed or cancelled in your Huawei Account → Subscriptions.
-  </p>
+    <h2>Advertising</h2>
+    <p>Carvex displays ads through <strong>Huawei Ads (Petal Ads)</strong>. To serve ads, Huawei Ads may collect and process:</p>
+    <ul>
+      <li>Huawei OAID (Open Advertising ID) — a resettable advertising identifier</li>
+      <li>IP address</li>
+      <li>Approximate (country/region-level) location</li>
+      <li>Ad interaction data (e.g., which ads you view or tap)</li>
+    </ul>
+    <p>
+      This data is used to serve and measure ads. You can reset or limit your
+      advertising identifier at any time in your device settings
+      (Settings → Privacy → Ads / OAID). <strong>Premium subscribers do not see ads.</strong>
+      Huawei Ads is governed by Huawei's own privacy policy.
+    </p>
 
-  <h2>What we do not collect</h2>
-  <ul>
-    <li>We do not collect your name, email, phone number, or contacts.</li>
-    <li>We do not track your precise location.</li>
-    <li>We do not use third-party behavioral analytics.</li>
-    <li>We do not sell your personal data. Data is shared only with the ad and payment providers above, acting as processors for their respective functions.</li>
-  </ul>
+    <h2>Subscriptions (in-app purchases)</h2>
+    <p>Carvex offers an optional premium subscription:</p>
+    <ul>
+      <li>Carvex Premium Monthly — USD 1.99 / month</li>
+      <li>Carvex Premium Yearly — USD 9.99 / year</li>
+    </ul>
+    <p>
+      Payments are processed by <strong>Huawei In-App Purchases (HMS IAP)</strong>.
+      Carvex does not receive or store your payment-card details. Subscriptions can be
+      managed or cancelled in your Huawei Account → Subscriptions.
+    </p>
 
-  <h2>Children</h2>
-  <p>
-    Carvex is not directed at children under 13 and does not knowingly collect data
-    from them.
-  </p>
+    <h2>What we do not collect</h2>
+    <ul>
+      <li>We do not collect your name, email, phone number, or contacts.</li>
+      <li>We do not track your precise location.</li>
+      <li>We do not use third-party behavioral analytics.</li>
+      <li>We do not sell your personal data. Data is shared only with the ad and payment providers above, acting as processors for their respective functions.</li>
+    </ul>
 
-  <h2>Changes to this policy</h2>
-  <p>
-    We may update this policy from time to time. Material changes will be reflected
-    on this page with a new effective date.
-  </p>
+    <h2>Children</h2>
+    <p>Carvex is not directed at children under 13 and does not knowingly collect data from them.</p>
 
-  <h2>Contact</h2>
-  <p>
-    Questions about this policy? Email
-    <a href="mailto:dev.hamam@gmail.com">dev.hamam@gmail.com</a>.
-  </p>
+    <h2>Changes to this policy</h2>
+    <p>
+      We may update this policy from time to time. Material changes will be reflected
+      on this page with a new effective date.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy? Email <a href="mailto:dev.hamam@gmail.com">dev.hamam@gmail.com</a>.</p>
+  </main>
+
+  <!-- ============ ARABIC (MSA) ============ -->
+  <main id="ar" dir="rtl" lang="ar" hidden>
+    <h1>كارفكس — سياسة الخصوصية</h1>
+    <p class="effective">أندرويد (متجر هواوي AppGallery) · تاريخ السريان: 15 يونيو 2026</p>
+
+    <p>
+      كارفكس تطبيق أندرويد، يُوزَّع عبر متجر هواوي AppGallery، يجمع إعلانات السيارات
+      المستعملة من الأسواق العامة في منطقة الخليج (قطر، الإمارات، السعودية، الكويت،
+      البحرين، وعُمان). توضّح هذه السياسة البيانات التي يجمعها التطبيق والبيانات التي
+      لا يجمعها.
+    </p>
+
+    <h2>نظرة عامة</h2>
+    <p>
+      صُمِّم كارفكس ليحترم خصوصيتك. فهو لا يتطلب إنشاء حساب، ولا يطلب اسمك أو بريدك
+      الإلكتروني أو رقم هاتفك، ولا يتتبّع موقعك.
+    </p>
+
+    <h2>البيانات المخزّنة على جهازك</h2>
+    <p>
+      تُخزَّن مفضّلاتك وعمليات البحث المحفوظة وملاحظاتك وسجل المشاهدات الأخيرة
+      <strong>على جهازك فقط</strong>. ولا تُرفَع هذه البيانات إلينا ولا تُشارَك مع أي
+      جهة. وحذف التطبيق يحذفها.
+    </p>
+
+    <h2>بيانات إعلانات السيارات</h2>
+    <p>
+      تُجلَب معظم الإعلانات مباشرةً من المواقع العامة. أمّا الإعلانات المميّزة فتُجلَب
+      من خادم نُشغّله (مُستضاف على Google Firebase Storage). ومثل أي خادم ويب، يسجّل هذا
+      الخادم بيانات الطلب القياسية — عنوان IP ووقت الطلب — وتُستخدَم فقط لتشغيل الخدمة
+      وتأمينها.
+    </p>
+
+    <h2>الإعلانات</h2>
+    <p>يعرض كارفكس إعلانات عبر <strong>Huawei Ads (Petal Ads)</strong>. ولعرض الإعلانات، قد تجمع Huawei Ads وتعالج:</p>
+    <ul>
+      <li>معرّف هواوي الإعلاني OAID — وهو معرّف إعلاني قابل لإعادة التعيين</li>
+      <li>عنوان IP</li>
+      <li>موقع تقريبي (على مستوى الدولة/المنطقة)</li>
+      <li>بيانات التفاعل مع الإعلانات (مثل الإعلانات التي تشاهدها أو تنقر عليها)</li>
+    </ul>
+    <p>
+      تُستخدَم هذه البيانات لعرض الإعلانات وقياسها. ويمكنك إعادة تعيين معرّفك الإعلاني
+      أو تقييده في أي وقت من إعدادات جهازك (الإعدادات ← الخصوصية ← الإعلانات / OAID).
+      <strong>ولا يرى المشتركون في الباقة المميّزة أي إعلانات.</strong>
+      وتخضع Huawei Ads لسياسة خصوصية هواوي.
+    </p>
+
+    <h2>الاشتراكات (المشتريات داخل التطبيق)</h2>
+    <p>يوفّر كارفكس اشتراكًا مميّزًا اختياريًا:</p>
+    <ul>
+      <li>كارفكس بريميوم شهري — 1.99 دولار أمريكي / شهريًا</li>
+      <li>كارفكس بريميوم سنوي — 9.99 دولار أمريكي / سنويًا</li>
+    </ul>
+    <p>
+      تُعالَج المدفوعات عبر <strong>مشتريات هواوي داخل التطبيق (HMS IAP)</strong>. ولا
+      يستلم كارفكس بيانات بطاقتك ولا يخزّنها. ويمكن إدارة الاشتراكات أو إلغاؤها من
+      حساب هواوي ← الاشتراكات.
+    </p>
+
+    <h2>ما لا نجمعه</h2>
+    <ul>
+      <li>لا نجمع اسمك أو بريدك الإلكتروني أو رقم هاتفك أو جهات اتصالك.</li>
+      <li>لا نتتبّع موقعك الدقيق.</li>
+      <li>لا نستخدم أدوات تحليل سلوكية من جهات خارجية.</li>
+      <li>لا نبيع بياناتك الشخصية. ولا تُشارَك البيانات إلا مع مزوّدي الإعلانات والدفع المذكورين أعلاه، بوصفهم معالِجين لوظائفهم الخاصة.</li>
+    </ul>
+
+    <h2>الأطفال</h2>
+    <p>كارفكس غير موجَّه للأطفال دون سن 13 عامًا، ولا يجمع بياناتهم عن قصد.</p>
+
+    <h2>التغييرات على هذه السياسة</h2>
+    <p>
+      قد نُحدّث هذه السياسة من وقت لآخر. وستظهر التغييرات الجوهرية على هذه الصفحة مع
+      تاريخ سريان جديد.
+    </p>
+
+    <h2>التواصل</h2>
+    <p>لأي أسئلة حول هذه السياسة، راسلنا على <a href="mailto:dev.hamam@gmail.com">dev.hamam@gmail.com</a>.</p>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      var en = document.getElementById('en'), ar = document.getElementById('ar');
+      var isAr = lang === 'ar';
+      ar.hidden = !isAr; en.hidden = isAr;
+      document.getElementById('btn-ar').classList.toggle('active', isAr);
+      document.getElementById('btn-en').classList.toggle('active', !isAr);
+      document.documentElement.lang = lang;
+      document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+      try { localStorage.setItem('carvex-privacy-lang', lang); } catch (e) {}
+    }
+    // Restore last choice, or default to the device language if Arabic.
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem('carvex-privacy-lang'); } catch (e) {}
+      var deviceAr = (navigator.language || '').toLowerCase().indexOf('ar') === 0;
+      setLang(saved || (deviceAr ? 'ar' : 'en'));
+    })();
+  </script>
 </body>
 </html>
